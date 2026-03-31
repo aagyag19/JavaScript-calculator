@@ -4,83 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-<style>
-    body {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .main {
-
-        justify-content: center;
-  
-        align-items: center;
-
-        margin-top:70px;
-        background-color: black;
-        border-radius: 20px;
-        overflow:hidden;
-    }
-
-    .box {
-        background-color: black;
-        border-radius: 20px;
-        color: white;
-        width: 200px; 
-        height: 80px;
-        border: none;
-        text-align: right;
-        font-size: 40px;
-
-    }
-
-
-    .first-row, .second_row, .third_row, .fourth_row, .fifth_row {
-        display: flex;
-
-    }
-
-
-    .btn, .ybtn, .dbtn, .obtn {
-        width: 60px;
-        height: 60px;
-        font-size: 20px;
-        border: none;
-        align-items: center;
-        justify-content: center;
-    }
-
-
-
-    .btn {
-        background-color: darkgray;
-        color: white;
-    }
-    .ybtn {
-        background-color: orange;
-        color: white;
-    }
-
-    .dbtn {
-        background-color: gray;
-        color: white;
-    }
-
-    .obtn {
-        width: 120px;
-        background-color:gray;
-        color: white;
-
-    }
-
-</style>
-
-
+    <link rel="stylesheet" href="calculatorJS.css">
+    <script src="calculatorJS.js"></script>
 </head>
 
 <body>
-
     <div class="main">
         <div class="field">
             <input class="box" type="text" id="dis" name="display">
@@ -123,31 +51,9 @@
             <div class="fifth_row">
                     <button onclick="disp('0')" class="obtn">0</button>
                     <button onclick="disp('.')" class="btn">.</button>
-                    <button onclick="calc()" class="ybtn">=</button>
+                    <button onclick="calc()" class="eybtn">=</button>
             </div>
         </div>
     </div>
-
-    <script>
-        function disp(val){
-            document.getElementById("dis").value+=val;
-        }
-
-        function calc(){
-            let data=document.getElementById("dis").value;
-            let res=eval(data);
-            document.getElementById("dis").value=res;
-        }
-
-        function clr(){
-            document.getElementById("dis").value='';
-        }
-
-        function toggle(){
-            let n =document.getElementById("dis").value;
-            let newN=n*-1;
-            document.getElementById("dis").value=newN;
-        }
-    </script>
 </body>
 </html>

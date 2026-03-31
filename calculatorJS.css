@@ -1,0 +1,76 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.main {
+    justify-content: center;
+    align-items: center;
+    margin-top:70px;
+    background-color: black;
+    border-radius: 20px;
+    overflow:hidden;
+}
+
+
+.box{
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+    width: 200px; 
+    height: 80px;
+    border: none;
+    text-align: right;
+    font-size: 40px;
+}
+ 
+
+.first-row, .second_row, .third_row, .fourth_row, .fifth_row {
+    display: flex;
+    border:1px solid black;
+}
+
+
+.btn, .ybtn, .dbtn, .obtn, .eybtn {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    align-items: center;
+    justify-content: center;
+    border:1px solid black;
+}
+
+
+.btn {
+    background-color: darkgray;
+    color: white;
+}
+
+
+.ybtn, .eybtn {
+    background-color: orange;
+    color: white;
+}
+
+
+.dbtn {
+    background-color: gray;
+    color: white;
+}
+
+
+.obtn {
+    width: 120px;
+    background-color:gray;
+    color: white;
+    border-bottom-left-radius: 20px;
+
+}
+
+
+.eybtn{
+    border-bottom-right-radius: 20px;
+}
