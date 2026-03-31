@@ -74,3 +74,6 @@ body {
 .eybtn{
     border-bottom-right-radius: 20px;
 }
+.new-btn1{
+    display: flex;
+}
